@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Product card</title>
+    <style>
+        body{
+            background-color: #fbeeff;
+            font-family: Arial;
+        }
+        .card{
+            width:220px;
+            margin:20px;
+        }
+        .image-box{
+            position: relative;
+            background-color: #e53935;
+            border-radius: 15px;
+            overflow:hidden;
+        }
+        .image-box img{
+            width:100%;
+            display:block;
+            height: 140px;
+        }
+        .badge{
+            position:absolute;
+            top:10px;
+            left:10px;
+            background-color: #d32f2f;
+            color:white;
+            padding:5px 10px;
+            font-size:14px;
+        }
+        h2{
+            margin: 15px 0 5px 10px;
+        }
+        .price{
+            color:green;
+            font-weight: bold;
+            margin-left:10px ;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="image-box">
+            <span class="badge">New!</span>
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="sport shoes">
+        </div>
+        <h2>sport shoes</h2>
+        <p class="price">$2,499</p>
+    </div>
+</body>
+</html>
