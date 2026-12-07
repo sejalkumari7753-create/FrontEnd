@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Employment Application Form</title>
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background-color: white;
+        margin: 20px;
+    }
+    h2{
+        margin-bottom: 5px;
+    }
+    .box{
+        border: 1px solid #ddd;
+        padding: 15px;
+        margin-bottom: 10px;
+    }
+    label{
+        display: block;
+        margin-top: 5px;
+        font-size: 14px;
+    }
+    input, select, textarea{
+        margin: 2px 0 5px 0;
+        padding: 3px;
+    }
+    table{
+        width: 100%;
+        text-align: center;
+    }
+    table input{
+        width: 95%;
+    }
+    .inline label{
+        display: inline;
+    }
+    .skill-row{
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin: 8px 0;
+    }
+    .skill-row label{
+        width: 140px;
+        margin: 0;
+    }
+    button{
+        margin-top: 10px;
+        padding: 3px 8px;
+    }
+</style>
+</head>
+<body>
+
+<h2>Employment Application Form</h2>
+<p>Please complete all sections of this form. Fields marked with * are required.</p>
+
+<form>
+    <!-- 1. Personal Information -->
+    <div class="box">
+        <b>Personal Information</b><br><br>
+        <label>Title: 
+            <select><option>Please select</option><option>Mr.</option><option>Ms.</option><option>Mrs.</option></select>
+        </label>
+        <label>First Name *: <input type="text" required></label>
+        <label>Last Name *: <input type="text" required></label>
+        <label>Email Address *: <input type="email" required></label>
+        <label>Phone Number *: <input type="tel" placeholder="123-456-7890" required></label>
+        <label>Date of Birth *: <input type="date" required></label>
+        <label>Address *:</label>
+        <textarea rows="3" cols="30"></textarea>
+    </div>
+
+    <!-- 2. Employment Details -->
+    <div class="box">
+        <b>Employment Details</b><br><br>
+        <label>Desired Position *: 
+            <select><option>Please select</option><option>Developer</option><option>Designer</option><option>Manager</option></select>
+        </label>
+        <label>Expected Salary ($): <input type="number"></label>
+        <label>Available Start Date *: <input type="date" required></label>
+        <label class="inline">Employment Type *: 
+            <input type="radio" name="type"> Full-time 
+            <input type="radio" name="type"> Part-time 
+            <input type="radio" name="type"> Contract
+        </label>
+        <label class="inline">Remote Work Options: 
+            <input type="checkbox"> Open to remote work 
+            <input type="checkbox"> Interested in hybrid model
+        </label>
+    </div>
+
+    <!-- 3. Education History -->
+    <div class="box">
+        <b>Education History</b>
+        <table>
+            <tr><th>Institution</th><th>Degree</th><th>Field of Study</th><th>Graduation Year</th></tr>
+            <tr>
+                <td><input type="text"></td>
+                <td><select><option>Select</option><option>B.Tech</option><option>BCA</option><option>MCA</option></select></td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td><input type="text"></td>
+                <td><select><option>Select</option><option>B.Tech</option><option>BCA</option><option>MCA</option></select></td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- 4. Work Experience -->
+    <div class="box">
+        <b>Work Experience</b>
+        <table>
+            <tr><th>Company</th><th>Position</th><th>Start Date</th><th>End Date</th><th>Responsibilities</th></tr>
+            <tr>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="date"></td>
+                <td><input type="date"></td>
+                <td><textarea rows="2"></textarea></td>
+            </tr>
+            <tr>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="date"></td>
+                <td><input type="date"></td>
+                <td><textarea rows="2"></textarea></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- 5. Skills -->
+    <div class="box">
+        <b>Skills Assessment</b>
+        <p>Rate your proficiency in the following skills (1=Beginner, 5=Expert):</p>
+        <div class="skill-row"><label>Communication:</label><input type="range" min="1" max="5"></div>
+        <div class="skill-row"><label>Leadership:</label><input type="range" min="1" max="5"></div>
+        <div class="skill-row"><label>Technical Ability:</label><input type="range" min="1" max="5"></div>
+        <br>
+        <label>Additional Skills:</label>
+        <textarea rows="4" cols="40" placeholder="List any other relevant skills"></textarea>
+    </div>
+
+    <!-- 6. Documents -->
+    <div class="box">
+        <b>Documents</b><br><br>
+        <label>Upload Resume (PDF/DOCX) *: <input type="file" required></label>
+        <label>Cover Letter (optional): <input type="file"></label>
+        <label>Portfolio Link: <input type="url" placeholder="https://"></label>
+    </div>
+
+    <!-- 7. References -->
+    <div class="box">
+        <b>References</b>
+        <p>Please provide at least two professional references:</p>
+        <table>
+            <tr><th>Name</th><th>Position</th><th>Company</th><th>Email</th><th>Phone</th></tr>
+            <tr>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="email"></td>
+                <td><input type="tel" placeholder="123-456-7890"></td>
+            </tr>
+            <tr>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="email"></td>
+                <td><input type="tel" placeholder="123-456-7890"></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- 8. Terms -->
+    <div class="box">
+        <b>Terms and Conditions</b><br><br>
+        <label class="inline"><input type="checkbox" required> I hereby declare that the information provided is true and accurate to the best of my knowledge. *</label><br><br>
+        <label class="inline"><input type="checkbox" required> I agree to the processing of my personal data for the purpose of recruitment. *</label><br><br>
+        <label class="inline"><input type="checkbox"> I would like to receive notifications about future job opportunities.</label><br><br>
+        <button type="submit">Submit Application</button>
+        <button type="reset">Clear Form</button>
+    </div>
+</form>
+
+</body>
+</html>
